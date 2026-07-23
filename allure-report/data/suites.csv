@@ -1,0 +1,5 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","5382","registertest@sanity","chromium","2026-07-20","passed","2026-07-20","test combine","TCcombine.spec.js","",""
+"","6736","registertest@sanity","chrome","2026-07-20","passed","2026-07-20","test combine","TCcombine.spec.js","",""
+"","5748","logintest@sanity@regression","chrome","2026-07-20","passed","2026-07-20","test combine","TCcombine.spec.js","",""
+"","4711","logintest@sanity@regression","chromium","2026-07-20","passed","2026-07-20","test combine","TCcombine.spec.js","",""
